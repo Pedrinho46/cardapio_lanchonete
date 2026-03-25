@@ -1,0 +1,234 @@
+/* ESTILO GERAL DA PÁGINA */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* fonte do site */
+    margin: 0; /* remove margem padrão do navegador */
+    padding: 0; /* remove espaçamento interno padrão */
+    background-color: rgb(12, 31, 47); /* cor de fundo escura */
+}
+
+/* HEADER / BANNER PRINCIPAL */
+header {
+    background-image: linear-gradient( /* cria uma camada escura sobre a imagem */
+        rgba(0,0,0,0.6),
+        rgba(0,0,0,0.6)
+    ), url("files/close-up-delicious-burger.png"); /* imagem de fundo */
+
+    background-size: cover; /* faz a imagem cobrir todo o espaço */
+    background-position: center; /* centraliza a imagem */
+    background-repeat: no-repeat; /* evita repetição da imagem */
+
+    color: white; /* cor do texto */
+    text-align: center; /* centraliza o texto */
+    padding: 4rem 0; /* espaço interno (altura do banner) */
+}
+
+/* CONTAINER DO BANNER */
+.banner {
+    display: flex; /* ativa flexbox */
+    align-items: center; /* centraliza verticalmente */
+    justify-content: center; /* centraliza horizontalmente */
+}
+
+/* CONTEÚDO DO BANNER */
+.banner-content {
+    width: 90%; /* largura máxima */
+}
+
+/* TÍTULO PRINCIPAL */
+.banner-content h1 {
+    font-size: 3rem; /* tamanho grande */
+    margin-bottom: 0.5rem; /* espaço abaixo */
+}
+
+/* TEXTO DO BANNER */
+.banner p {
+    font-size: 1.2rem; /* tamanho médio */
+    margin-bottom: 1.5rem; /* espaço abaixo */
+}
+
+/* LINKS DO MENU */
+nav a {
+    color: black; /* cor do texto */
+    text-decoration: none; /* remove sublinhado */
+    margin: 0 0.5rem; /* espaçamento lateral */
+    padding: 0.5rem 1rem; /* espaçamento interno */
+    border-radius: 6px; /* bordas arredondadas */
+    background-color: rgb(218, 221, 42); /* cor do botão */
+    font-weight: bold; /* texto em negrito */
+    transition: 0.3s; /* animação suave */
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+nav a:hover {
+    background-color: rgb(216, 191, 49); /* muda cor */
+    transform: scale(1.05); /* aumenta levemente */
+}
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 90%; /* largura da página */
+    margin: 2rem auto; /* centraliza horizontalmente */
+}
+
+/* GRID DE PRODUTOS */
+.categoria {
+    display: grid; /* ativa grid layout */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* responsivo automático */
+    gap: 1.5rem; /* espaço entre os cards */
+    margin-bottom: 2rem; /* espaço abaixo */
+}
+
+/* CARD DO PRODUTO */
+.produto {
+    background: white; /* fundo branco */
+    border-radius: 12px; /* bordas arredondadas */
+    padding: 12px; /* espaçamento interno */
+    text-align: center; /* centraliza texto */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* sombra */
+    transition: 0.3s; /* animação suave */
+}
+
+/* EFEITO AO PASSAR O MOUSE NO CARD */
+.produto:hover {
+    transform: translateY(-5px); /* sobe um pouco */
+}
+
+/* IMAGEM DO PRODUTO */
+.produto img {
+    width: 100%; /* ocupa toda largura do card */
+    height: 180px; /* altura fixa */
+    object-fit: cover; /* corta sem distorcer */
+    border-radius: 10px; /* bordas arredondadas */
+    margin-bottom: 0.8rem; /* espaço abaixo */
+}
+
+/* TÍTULO DO PRODUTO */
+.produto h3 {
+    margin: 0.5rem 0; /* espaçamento vertical */
+}
+
+/* DESCRIÇÃO */
+.produto p {
+    font-size: 0.9rem; /* texto menor */
+    color: #555; /* cinza */
+}
+
+/* PREÇO */
+.preco {
+    display: block; /* quebra linha */
+    font-weight: bold; /* destaque */
+    margin: 0.5rem 0; /* espaço */
+}
+
+/* BOTÃO */
+.produto button {
+    background-color: #ff3c00; /* cor do botão */
+    color: white; /* texto branco */
+    border: none; /* remove borda */
+    padding: 0.5rem 1rem; /* espaçamento */
+    border-radius: 6px; /* arredondado */
+    cursor: pointer; /* mãozinha */
+    transition: 0.3s; /* animação */
+}
+
+/* HOVER DO BOTÃO */
+.produto button:hover {
+    background-color: #cc2f00; /* cor mais escura */
+}
+
+/* SEÇÃO DE PEDIDO */
+#pedido {
+    background: white; /* fundo branco */
+    padding: 1rem; /* espaçamento */
+    border-radius: 10px; /* borda arredondada */
+    margin-top: 2rem; /* espaço acima */
+}
+#pedido button {
+    background-color: #ff3c00; /* cor do botão */
+    color: white; /* texto branco */
+    border: none; /* remove borda */
+    padding: 0.5rem 1rem; /* espaçamento */
+    border-radius: 6px; /* arredondado */
+    cursor: pointer; /* mãozinha */
+    transition: 0.3s; /* animação */
+}
+
+/* RODAPÉ */
+footer {
+    text-align: center; /* centraliza texto */
+    padding: 1rem; /* espaçamento */
+    background: #080808; /* fundo preto */
+    color: white; /* texto branco */
+    margin-top: 2rem; /* espaço acima */
+}
+
+/* SEÇÃO DE CONTATO */
+#contato {
+    background: white; /* fundo branco */
+    padding: 1rem; /* espaçamento */
+    border-radius: 10px; /* borda arredondada */
+    margin-top: 2rem; /* espaço acima */
+}
+
+/* FUNDO ESCURO */
+.modal {
+    display: none; /* começa escondido */
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    background: rgba(0,0,0,0.6); /* fundo escuro */
+    justify-content: center;
+    align-items: center;
+}
+
+/* CAIXA */
+.modal-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    text-align: center;
+}
+
+/* INPUTS */
+.modal-content input,
+.modal-content textarea {
+    width: 100%;
+    margin: 10px 0;
+    padding: 8px;
+}
+
+/* BOTÕES */
+.modal-botoes {
+    display: flex;
+    justify-content: space-between;
+}
+
+.modal-botoes button {
+    padding: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+#confirmar {
+    background-color: #0d7c0d; /* cor do botão */
+    color: white; /* texto branco */
+    border: none; /* remove borda */
+    padding: 0.5rem 1rem; /* espaçamento */
+    border-radius: 6px; /* arredondado */
+    cursor: pointer; /* mãozinha */
+    transition: 0.3s; /* animação */
+}
+
+#fechar {
+    background-color: #d21919; /* cor do botão */
+    color: white; /* texto branco */
+    border: none; /* remove borda */
+    padding: 0.5rem 1rem; /* espaçamento */
+    border-radius: 6px; /* arredondado */
+    cursor: pointer; /* mãozinha */
+    transition: 0.3s; /* animação */
+}
