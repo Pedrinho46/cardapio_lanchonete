@@ -3,7 +3,7 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* fonte do site */
     margin: 0; /* remove margem padrão do navegador */
     padding: 0; /* remove espaçamento interno padrão */
-    background-color: rgb(12, 31, 47); /* cor de fundo escura */
+    background-color: rgb(60, 63, 67); /* cor de fundo escura */
 }
 
 /* HEADER / BANNER PRINCIPAL */

@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Barbearia Style</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- 🔝 MENU -->
+  <header class="navbar">
+    <h1>💈 Barbearia Style</h1>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <div class="container">
+
+    <!-- 🧱 CONTEÚDO PRINCIPAL -->
+    <main>
+
+      <section id="inicio">
+        <h2>Bem-vindo à Barbearia</h2>
+        <p>Seu estilo começa aqui.</p>
+      </section>
+
+      <section id="servicos" class="servicos">
+
+        <div class="card">
+          <h2>Corte</h2>
+          <p>R$ <span class="preco">30</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Barba</h2>
+          <p>R$ <span class="preco">20</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Sobrancelha</h2>
+          <p>R$ <span class="preco">10</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Combo Corte + Barba</h2>
+          <p>R$ <span class="preco">45</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Combo Corte + Sobrancelha</h2>
+          <p>R$ <span class="preco">35</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Combo Barba + Sobrancelha</h2>
+          <p>R$ <span class="preco">30</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+        <div class="card">
+          <h2>Combo Completo</h2>
+          <p>R$ <span class="preco">55</span></p>
+          <button class="add-btn">Adicionar</button>
+        </div>
+
+      </section>
+
+      <!-- CARRINHO -->
+      <section class="carrinho">
+        <h2>🧾 Serviços Selecionados</h2>
+        <ul id="lista-servicos"></ul>
+      </section>
+
+      <!-- TOTAL -->
+      <section class="total">
+        <h2>Total: R$ <span id="total">0</span></h2>
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <p>Entre em contato pelo telefone ou redes sociais.</p>
+      </section>
+
+    </main>
+
+    <!-- 📌 SIDEBAR -->
+    <aside class="sidebar">
+      <h3>📍 Localização</h3>
+      <p onclick="abrirMapa()">Rua Piauí, 399 - Londrina</p>
+
+      <hr>
+
+      <h3>⏰ Horário</h3>
+      <p>Seg - Sex: 08:00 - 19:00</p>
+      <p>Sábado: 08:00 - 14:00</p>
+
+      <hr>
+
+      <h3>💳 Pagamento</h3>
+      <div class="pagamentos">
+        <span>Dinheiro</span>
+        <span>Crédito</span>
+        <span>Débito</span>
+        <span>PIX</span>
+      </div>
+    </aside>
+
+  </div>
+
+  <!-- 🪟 MODAL -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+
+      <span class="fechar">&times;</span>
+
+      <h2>Agendamento</h2>
+      <p id="servico-nome"></p>
+
+        <h3>Horários disponíveis</h3>
+
+        <div class="horarios">
+        <button class="hora">09:00</button>
+        <button class="hora">09:30</button>
+        <button class="hora">10:00</button>
+        <button class="hora">10:30</button>
+        </div>
+
+      <label>Pagamento:</label>
+      <select id="pagamento">
+        <option>Dinheiro</option>
+        <option>Cartão Crédito</option>
+        <option>Cartão Débito</option>
+        <option>PIX</option>
+      </select>
+
+      <button id="confirmar">Confirmar</button>
+
+    </div>
+  </div>
+
+</body>
+</html>
