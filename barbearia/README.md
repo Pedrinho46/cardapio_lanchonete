@@ -68,15 +68,6 @@ Este projeto foi desenvolvido para praticar:
 
 ---
 
-## 📞 Contato
-
-Caso queira melhorar o projeto ou usar como base:
-
-📧 Seu email aqui
-📱 Seu WhatsApp aqui
-
----
-
 ## ⭐ Contribuição
 
 Sinta-se livre para contribuir com melhorias!
